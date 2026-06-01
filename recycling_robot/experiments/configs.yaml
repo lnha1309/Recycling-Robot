@@ -1,0 +1,20 @@
+q_learning:
+  alpha: 0.1
+  gamma: 0.97
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay: 0.995
+  n_episodes: 3000
+
+sarsa:
+  alpha: 0.1
+  gamma: 0.97
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay: 0.995
+  n_episodes: 3000
+
+evaluation:
+  n_seeds: 10           # seed 0 to 9
+  n_eval_episodes: 100
+  max_steps_per_episode: 200
